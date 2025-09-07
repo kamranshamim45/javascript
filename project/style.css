@@ -1,0 +1,94 @@
+*{
+  margin:0;
+  padding:0;
+}
+body{
+  background-color: #548654;
+  text-align: center;
+  animation: bgShift 4s infinite;
+}
+.container{
+  height:70vh;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+
+}
+.game{
+  height:60vmin;
+  width:60vmin;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content: center;
+  align-items: center;
+  gap:1.5vmin;
+}
+.box{
+  height:18vmin;
+  width:18vmin;
+  border-radius: 1rem;
+  border:none;
+  box-shadow: 0 0 1rem rgba(0,0,0,0.4);
+  font-size: 6vmin;
+  color:#b04d4d;
+  background-color:bisque;
+}
+#reset{
+  padding:1rem;
+  font-size: 1.25rem;
+  background-color: #b04d4d;
+  color:#fff;
+  border:none;
+  border-radius: 0.5rem;
+
+}
+#new-btn{
+  padding:1rem;
+  font-size: 1.25rem;
+  background-color: #b04d4d;
+  color:#fff;
+  border:none;
+  border-radius: 0.5rem;
+  border-radius: 1rem;;
+}
+#msg{
+  color: #ffffc7;
+  font-size: 5mvin;
+}
+
+.msg-container{
+  height:80mvin;
+  display:flex;
+  justify-content: center;
+  flex-direction: column;
+  gap:4em;
+}
+.hide{
+  display: none;
+}
+
+@keyframes bgShift {
+  0%, 100% { background-color: #548654; }
+  50% { background-color: #4a6b4a; }
+}
+
+
+
+.balloon {
+  position: absolute;
+  font-size: 2rem;
+  animation: fall 3s linear infinite;
+  pointer-events: none;
+  z-index: 10;
+}
+
+@keyframes fall {
+  from {
+    top: -100px;
+    transform: rotate(0deg);
+  }
+  to {
+    top: 100vh;
+    transform: rotate(360deg);
+  }
+}
